@@ -7,9 +7,94 @@
     "rawUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc/main/",
     "githubUrl": "https://github.com/mubarakandriana1/net-misc"
   },
-  "generatedAt": "2026-12-19T14:33:40Z",
-  "count": 1,
+  "generatedAt": "2026-12-19T14:48:52Z",
+  "count": 2,
   "clips": [
+    {
+      "id": "My Neighbor Totoro",
+      "folder": "My Neighbor Totoro",
+      "title": "My Neighbor Totoro",
+      "description": "",
+      "tags": [],
+      "repo": "mubarakandriana1/net-misc-data-2",
+      "branch": "main",
+      "src": "My Neighbor Totoro/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/master.m3u8",
+      "thumbnail": "My Neighbor Totoro/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/thumb.jpg",
+      "duration": 5219.3,
+      "durationLabel": "1:26:59",
+      "segments": 1740,
+      "fileCount": 2406,
+      "sizeMB": 4990.09,
+      "createdAt": "2026-12-19T14:34:49Z",
+      "imdbId": "tt0096283",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "My Neighbor Totoro/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_forced",
+          "lang": "id",
+          "label": "Indonesia (Forced)",
+          "src": "My Neighbor Totoro/subs/indonesian_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/subs/indonesian_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "My Neighbor Totoro/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "english_forced",
+          "lang": "en",
+          "label": "English (Forced)",
+          "src": "My Neighbor Totoro/subs/english_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/subs/english_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "My Neighbor Totoro/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-2/main/My%20Neighbor%20Totoro/subs/japanese.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Nausicaa of the Valley of the Wind",
       "folder": "Nausicaa of the Valley of the Wind",
