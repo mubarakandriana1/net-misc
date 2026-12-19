@@ -7,9 +7,94 @@
     "rawUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc/main/",
     "githubUrl": "https://github.com/mubarakandriana1/net-misc"
   },
-  "generatedAt": "2026-12-19T15:15:48Z",
-  "count": 3,
+  "generatedAt": "2026-12-19T15:34:23Z",
+  "count": 4,
   "clips": [
+    {
+      "id": "Kikis Delivery Service",
+      "folder": "Kikis Delivery Service",
+      "title": "Kikis Delivery Service",
+      "description": "",
+      "tags": [],
+      "repo": "mubarakandriana1/net-misc-data-4",
+      "branch": "main",
+      "src": "Kikis Delivery Service/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/master.m3u8",
+      "thumbnail": "Kikis Delivery Service/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/thumb.jpg",
+      "duration": 6231.13,
+      "durationLabel": "1:43:51",
+      "segments": 2077,
+      "fileCount": 2869,
+      "sizeMB": 6079.24,
+      "createdAt": "2026-12-19T15:17:22Z",
+      "imdbId": "tt0097814",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Kikis Delivery Service/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_forced",
+          "lang": "id",
+          "label": "Indonesia (Forced)",
+          "src": "Kikis Delivery Service/subs/indonesian_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/subs/indonesian_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Kikis Delivery Service/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "english_forced",
+          "lang": "en",
+          "label": "English (Forced)",
+          "src": "Kikis Delivery Service/subs/english_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/subs/english_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Kikis Delivery Service/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-4/main/Kikis%20Delivery%20Service/subs/japanese.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "My Neighbor Totoro",
       "folder": "My Neighbor Totoro",
