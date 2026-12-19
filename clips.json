@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc/main/",
     "githubUrl": "https://github.com/mubarakandriana1/net-misc"
   },
-  "generatedAt": "2026-12-19T14:48:52Z",
-  "count": 2,
+  "generatedAt": "2026-12-19T15:15:48Z",
+  "count": 3,
   "clips": [
     {
       "id": "My Neighbor Totoro",
@@ -168,6 +168,91 @@
           "label": "Chinese",
           "src": "Nausicaa of the Valley of the Wind/subs/chinese.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Spirited Away",
+      "folder": "Spirited Away",
+      "title": "Spirited Away",
+      "description": "",
+      "tags": [],
+      "repo": "mubarakandriana1/net-misc-data-3",
+      "branch": "main",
+      "src": "Spirited Away/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/master.m3u8",
+      "thumbnail": "Spirited Away/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/thumb.jpg",
+      "duration": 7515.65,
+      "durationLabel": "2:05:16",
+      "segments": 1879,
+      "fileCount": 2833,
+      "sizeMB": 5569.76,
+      "createdAt": "2026-12-19T14:59:59Z",
+      "imdbId": "tt0245429",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesian",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Spirited Away/subs/indonesian.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/subs/indonesian.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesian_forced",
+          "lang": "id",
+          "label": "Indonesia (Forced)",
+          "src": "Spirited Away/subs/indonesian_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/subs/indonesian_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Spirited Away/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "english_forced",
+          "lang": "en",
+          "label": "English (Forced)",
+          "src": "Spirited Away/subs/english_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/subs/english_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Spirited Away/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-3/main/Spirited%20Away/subs/japanese.vtt",
           "default": false
         }
       ]
