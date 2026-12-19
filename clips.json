@@ -1,0 +1,91 @@
+{
+  "repo": {
+    "owner": "mubarakandriana1",
+    "name": "net-misc",
+    "branch": "main",
+    "pagesUrl": "https://mubarakandriana1.github.io/net-misc/",
+    "rawUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc/main/",
+    "githubUrl": "https://github.com/mubarakandriana1/net-misc"
+  },
+  "generatedAt": "2026-12-19T14:33:40Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Nausicaa of the Valley of the Wind",
+      "folder": "Nausicaa of the Valley of the Wind",
+      "title": "Nausicaa of the Valley of the Wind",
+      "description": "",
+      "tags": [],
+      "repo": "mubarakandriana1/net-misc-data-1",
+      "branch": "main",
+      "src": "Nausicaa of the Valley of the Wind/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/master.m3u8",
+      "thumbnail": "Nausicaa of the Valley of the Wind/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/thumb.jpg",
+      "duration": 7044.91,
+      "durationLabel": "1:57:25",
+      "segments": 1751,
+      "fileCount": 2644,
+      "sizeMB": 5927.42,
+      "createdAt": "2026-12-19T14:07:50Z",
+      "imdbId": "tt0087544",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Nausicaa of the Valley of the Wind/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Nausicaa of the Valley of the Wind/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/subs/english.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese_cc",
+          "lang": "ja",
+          "label": "Japanese (CC)",
+          "src": "Nausicaa of the Valley of the Wind/subs/japanese_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/subs/japanese_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Nausicaa of the Valley of the Wind/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/mubarakandriana1/net-misc-data-1/main/Nausicaa%20of%20the%20Valley%20of%20the%20Wind/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
